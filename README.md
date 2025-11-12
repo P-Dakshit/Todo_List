@@ -14,8 +14,7 @@ This is a **React frontend application** for managing todos. The app demonstrate
 **Note:** This app is **frontend-only**, meaning there is **no backend or database** connected. All todo data is stored in the browser memory (state/Redux) and will be lost on page refresh.
 
 **Technologies Used:**
-- React.js (Functional Components & Hooks)  
-- Redux for state management  
+- React.js (Functional Components & Hooks)    
 - CSS for styling  
 - React Router for navigation (if used)  
 
